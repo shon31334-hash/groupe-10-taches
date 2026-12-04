@@ -1,1 +1,3 @@
-# groupe-10-taches
+# Liste de tâches
+
+Application web de suivi de tâches (HTML, CSS, JavaScript).
